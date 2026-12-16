@@ -1,0 +1,157 @@
+#Bienvenida {
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+}
+
+#menu {
+  max-width: 600px;
+  margin: 50px auto;
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+  display: block;
+}
+
+#menu ul {
+  display: inline-block;
+  text-align: left;
+  padding-left: 20px;
+}
+
+/* ==================== RECETA 1 ==================== */
+#receta1 {
+  text-align: left;
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  margin-left: 60px;
+}
+
+#receta1 img {
+  width: 280px;
+  height: auto;
+  display: block;
+  margin: 30px auto;
+}
+
+#receta1 h4 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-right: 80px;
+}
+
+#receta1 h3 {
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+  margin-top: 70px;
+  margin-right: 80px;
+}
+
+#preparacion {
+  text-align: left;
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  margin-left: 60px;
+}
+
+#preparacion h3 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-right: 80px;
+}
+
+/* ==================== RECETA 2 ==================== */
+#receta2 {
+  text-align: left;
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  margin-left: 60px;
+}
+
+#receta2 img {
+  width: 290px;
+  height: auto;
+  display: block;
+  margin: 40px auto;
+}
+
+#receta2 h4 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-right: 80px;
+}
+
+#receta2 h3 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-right: 80px;
+}
+
+#preparacion2 {
+  text-align: left;
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  margin-left: 60px;
+}
+
+#preparacion2 h3 {
+  text-align: center;
+  font-family: 'Lato', sans-serif;
+  margin-bottom: 20px;
+  margin-right: 80px;
+}
+
+/* ==================== RECETA 3 (CORREGIDA) ==================== */
+#receta3 {
+  text-align: left;
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  margin-left: 60px;
+}
+
+#receta3 img {
+  width: 290px;
+  height: auto;
+  display: block;
+  margin: 40px auto;
+}
+
+#receta3 h4 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-right: 80px;
+}
+
+#receta3 h3 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-right: 80px;
+}
+
+#receta3 ul {
+  text-align: left;
+  padding-left: 20px; /* Corregido: sin valores negativos */
+}
+
+#preparacion3 {
+  text-align: left;
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  margin-left: 60px;
+}
+
+#preparacion3 h3 {
+  margin-top: 60px;
+  margin-bottom: 20px;
+  text-align: center;
+  margin-right: 80px;
+}
+
+#preparacion3 ul {
+  text-align: left;
+  padding-left: 20px; /* Alineado igual que los ingredientes */
+}
