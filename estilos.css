@@ -3,19 +3,14 @@
   font-family: 'Lato', sans-serif;
 }
 
-#menu {
-  max-width: 600px;
-  margin: 50px auto;
-  text-align: center;
-  font-family: 'Lato', sans-serif;
-  display: block;
+#platos {
+  
+  text-align: center;     /* Alinea verticalmente el texto y el select */
+  margin-top: 70px;      
+  font-family: 'Lato', sans-serif; /* Espacio superior */
 }
 
-#menu ul {
-  display: inline-block;
-  text-align: left;
-  padding-left: 20px;
-}
+
 
 /* ==================== RECETA 1 ==================== */
 #receta1 {
@@ -33,8 +28,8 @@
 }
 
 #receta1 h4 {
-  margin-top: 60px;
-  margin-bottom: 20px;
+  margin-top: 80px;
+  margin-bottom: 30px;
   text-align: center;
   margin-right: 80px;
 }
