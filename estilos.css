@@ -150,3 +150,24 @@
   text-align: left;
   padding-left: 20px; /* Alineado igual que los ingredientes */
 }
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 24px;
+}
+
+#receta1 img,
+#receta2 img,
+#receta3 img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+div[id] {
+  scroll-margin-top: 24px;
+}

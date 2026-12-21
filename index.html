@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+   <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -23,17 +23,17 @@
 
 <div id="platos">
 <label>Selecciona un plato:</label>
-<select>
-<option>Forellenfilet</option>
-<option>sttufed cabbage</option>
-<option>Halušky</option>  
+<select id="plato-select">
+<option value="receta1">Forellenfilet</option>
+<option value="receta2">stufed cabbage</option>
+<option value="receta3">Halušky</option>  
 <option></option> 
 
 </select>
 </div>
 
 
-</section>
+
 
 
 
@@ -173,12 +173,23 @@
   </div>
 
 
+<script>
+  // 1. Buscar el <select> en el HTML usando su id
+  const select = document.getElementById("plato-select");
 
+  // 2. Quedarse "escuchando" cuando el usuario elija otra opción
+  select.addEventListener("change", () => {
+    // 3. Leer el value de la opción elegida (ej. "receta2")
+    const idDestino = select.value;
+    if (!idDestino) return; // Si eligió la opción vacía, no hace nada
 
-
-
-
-
+    // 4. Buscar el <div id="receta2"> y bajar hasta él
+    const seccion = document.getElementById(idDestino);
+    if (seccion) {
+      seccion.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
+</script>
 
 
 
