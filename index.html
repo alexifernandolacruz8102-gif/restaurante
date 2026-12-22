@@ -10,6 +10,7 @@
 
 </head>
 <body>
+
 <section id="Bienvenida">     
 
     <h1>Los mejores platos de slovaquia</h1>
@@ -21,14 +22,16 @@
 </p>            
 </section>
 
-<div id="platos">
-<label>Selecciona un plato:</label>
-<select id="plato-select">
-<option value="receta1">Forellenfilet</option>
-<option value="receta2">stufed cabbage</option>
-<option value="receta3">Halušky</option>  
-<option></option> 
 
+
+
+<div id="platos">
+<label for="plato-select">Selecciona un plato:</label>
+<select id="plato-select">
+<option value="" disabled selected>Elige una receta...</option>
+<option value="plato1">Sttufed cabbage</option>
+<option value="plato2">Halušky</option>
+<option value="plato3">Forellenfilet</option>  
 </select>
 </div>
 
@@ -42,7 +45,7 @@
 
 
 
-
+<section id="plato1">
 
 <div id="receta1">
         <h4>stuffed cabbage (Kapustnica)</h4>
@@ -101,9 +104,12 @@
     </p>
       
  </div>
-
-
+</section>
  
+
+
+<section id="plato2"> 
+
 
     <div id="receta2">
         <h4>Halušky</h4>
@@ -129,16 +135,17 @@
     <h3>Preparación</h3>
 
     <p> •Comenzaremos pelando y rallando las patatas con un rallador fino. <br>
-•Seguidamente, en un bol grande mezclamos las patatas ralladas con la harina, los huevos, la crema agria y una pizca de sal, hasta formar una masa suave.Fruta a domicilio <br>
+•Seguidamente, en un bol grande mezclamos las patatas ralladas con la harina, los huevos, la crema agria y una pizca de sal, hasta formar una masa suave. <br>
 •alentamos abundante agua con sal en una olla grande y cuando comience a hervir, con la ayuda de dos cucharillas formamos pequeñas porciones de la masa y las dejamos caer en el agua hirviendo. Estarán listos cuando salgan a la superficie y queden flotando. Es entonces cuando con una espumadera, los iremos escurriendo y dejándolos en un bol, reservando el caldo de cocción. <br>
 •Mientras se cuecen las porciones de masa, cortamos el tocino en cubos pequeños y lo sofreímos en una sartén hasta que quede dorado y crujiente. <br>
 •Añadimos en el bol el tocino sofrito, el queso Bryndza previamente desmenuzado, los Halusky y un poco de agua de cocción para darle más cremosidad. <br>
 •Mezclamos bien todo y ya podemos disfrutar de este estupendo plato. Si lo deseas, puedes espolvorear un poco de perejil fresco picado por encima. </p>
   </div>
 
+ </section>
 
 
-
+ <section id="plato3">  
 
 <div id="receta3"> 
     
@@ -167,11 +174,11 @@
 <ul>
 <li>Seca bien los filetes con papel absorbente y sazonar con sal,pimienta negra y unas gotas de jugo de limon</li>
 <li>Pasar ligeramente los filetes por harina de trigo para lograr  una costra dorada y evitar que se peguen</li>    
-<li> Calentar el aceite vegetal y un poco de mantequilla en na sarten.Cocinar el filete primero  por el lado de la piel durante 3 a 4 minutos hasta que quede crujiente</li>
+<li> Calentar el aceite vegetal y un poco de mantequilla en una sarten.Cocinar el filete primero  por el lado de la piel durante 3 a 4 minutos hasta que quede crujiente</li>
 <li> Retirar el pescado,derretir mantequilla fresca en la misma sarten hasta que tome un tono avellana,añadir perejil picado y bañar por encima</li>     
  </ul>
   </div>
-
+</section>
 
 <script>
   // 1. Buscar el <select> en el HTML usando su id
